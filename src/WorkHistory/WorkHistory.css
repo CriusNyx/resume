@@ -1,0 +1,10 @@
+.work-body h3 {
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+  font-weight: 500;
+  color: var(--color-red-400);
+}
+
+.work-body p {
+  margin-bottom: 1rem;
+}
