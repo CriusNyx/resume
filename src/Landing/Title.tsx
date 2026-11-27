@@ -38,10 +38,7 @@ function Dash() {
     return Math.round(Math.pow(Math.sin(value / 500), 2));
   });
   return (
-    <motion.span
-      initial={{ opacity: 0 }}
-      style={{ opacity }}
-    >
+    <motion.span initial={{ opacity: 0 }} style={{ opacity }}>
       _
     </motion.span>
   );
@@ -62,8 +59,8 @@ export function Title() {
           transition={{ delay: 3 }}
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
-          className={`absolute ${isMobile ? "-bottom-20" : "-bottom-10"} ${
-            isMobile ? "-left-10" : "-left-25"
+          className={`absolute ${isMobile ? "-bottom-20" : "-bottom-20"} ${
+            isMobile ? "-left-30" : "-left-40"
           } rotate-12`}
         >
           <p className="text-[20px]">
@@ -74,13 +71,21 @@ export function Title() {
               email: rjreynoldsw@gmail.com
             </a>
           </p>
+          <p className="text-[20px]">
+            <a
+              href="https://github.com/criusnyx"
+              style={{ color: "oklch(82.8% 0.189 84.429)" }}
+            >
+              github: CriusNyx
+            </a>
+          </p>
         </motion.div>
       </DropIn>
       <div className="flex flex-row self-end">
         <DropIn
           className="pl-1"
           Component={motion.div}
-          transition={{ delay: .75 }}
+          transition={{ delay: 0.75 }}
         >
           Developer,
         </DropIn>
