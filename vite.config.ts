@@ -4,9 +4,6 @@ import tailwindcss from "@tailwindcss/vite";
 
 // https://vite.dev/config/
 export default defineConfig({
-  plugins: [
-    react(),
-    tailwindcss(),
-  ],
-  base: "https://criusnyx.github.io/resume/",
+  plugins: [react(), tailwindcss()],
+  base: "https://rjreynolds.me",
 });

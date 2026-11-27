@@ -2,7 +2,7 @@
 
 This reposity contains the source code for my resume site.
 
-See deployed site [here](https://criusnyx.github.io/resume/).
+See deployed site [here](https://rjreynolds.me).
 
 ## Credits
 
