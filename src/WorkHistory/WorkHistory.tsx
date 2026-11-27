@@ -73,12 +73,7 @@ export function WorkHistory() {
         jobName="App Developer"
         tools={tommysTools}
         bullets={TommysBulletPoints}
-        GraphicComponent={() => (
-          <PlayVideoOnEnter
-            src={carAnimation}
-            blenderBadgeText={"I created this in Blender."}
-          />
-        )}
+        GraphicComponent={() => <PlayVideoOnEnter src={carAnimation} />}
       >
         <h3>Feature Development</h3>
         <p>
@@ -118,12 +113,7 @@ export function WorkHistory() {
         jobName="Full Stack Developer"
         tools={wofTools}
         bullets={WOFBulletPoints}
-        GraphicComponent={() => (
-          <PlayVideoOnEnter
-            src={boardsAnimation}
-            blenderBadgeText={"I also created this in Blender."}
-          />
-        )}
+        GraphicComponent={() => <PlayVideoOnEnter src={boardsAnimation} />}
       >
         <h3>Backend Development</h3>
         <p>
